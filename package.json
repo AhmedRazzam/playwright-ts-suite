@@ -1,0 +1,16 @@
+{
+  "name": "playwright-ts-suite",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript UI test suite for Sauce Demo, built on the Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
